@@ -1,0 +1,45 @@
+.movieItem {
+    background: white;
+    border-radius: 8px;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+    padding: 24px;
+    margin-bottom: 16px;
+    /* flex: 1 1 300px; */
+    /* height: 120px; */
+    position: relative;
+}
+
+.heading {
+    font-weight: bold;
+    font-size: 24px;
+    margin-bottom: 8px;
+}
+
+.paragraph {
+    font-size: 16px;
+    margin-bottom: 12px;
+}
+
+.button {
+    border: none;
+    padding: 8px 16px;
+    cursor: pointer;
+    border-radius: 4px;
+    transition: background 0.3s;
+}
+
+.deleteBtn {
+    position: absolute;
+    top: 10px;
+    right: 10px;
+    background: none;
+    border: none;
+    color: gray;
+    font-size: 16px;
+    cursor: pointer;
+    padding: 0;
+}
+
+.deleteBtn:hover {
+    color: darkred;
+}
